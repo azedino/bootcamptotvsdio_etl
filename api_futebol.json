@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "name": "Palmeiras",
+    "data": {
+      "position": 1,
+      "points": 29,
+      "games": 12,
+      "wins": 9,
+      "draws": 2,
+      "losses": 1
+    },
+    "next_games": [],
+    "players": []
+  },
+  {
+    "id":2,
+    "name":"Flamengo",
+    "data":{
+        "position":2,
+        "points":23,
+        "games":11,
+        "wins":7,
+        "draws":2,
+        "losses":2
+    },
+    "next-games":[
+        
+    ],
+    "players":[
+        
+    ]
+  },
+  {
+    "id":3,
+    "name":"Fluminense",
+    "data":{
+        "position":3,
+        "points":23,
+        "games":12,
+        "wins":7,
+        "draws":2,
+        "losses":3
+    },
+    "next-games":[
+        
+    ],
+    "players":[
+        
+    ]
+  },
+  {
+    "id":4,
+    "name":"São Paulo",
+    "data":{
+        "position":4,
+        "points":20,
+        "games":11,
+        "wins":6,
+        "draws":2,
+        "losses":4
+    },
+    "next-games":[
+        
+    ],
+    "players":[
+        
+    ]
+  },
+  {
+    "id":5,
+    "name":"Bahia",
+    "data":{
+        "position":5,
+        "points":20,
+        "games":11,
+        "wins":6,
+        "draws":2,
+        "losses":3
+    },
+    "next-games":[
+        
+    ],
+    "players":[
+        
+    ]
+  }
+  ]
